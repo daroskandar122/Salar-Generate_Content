@@ -1,0 +1,379 @@
+[
+  {
+    "id": "gen_1788128418732_5j8mtv",
+    "createdAt": "2026-08-30T22:20:18.736Z",
+    "topic": "Projectile Motion",
+    "subject": "Physics",
+    "docType": "Report",
+    "pointCount": 10,
+    "tone": "Academic",
+    "items": [
+      {
+        "pointNumber": 1,
+        "typeTag": "Section 1.0",
+        "title": "1.0 Introduction & Background Study of Projectile Motion"
+      },
+      {
+        "pointNumber": 2,
+        "typeTag": "Section 2.0",
+        "title": "2.0 Literature Review & Theoretical Framework"
+      },
+      {
+        "pointNumber": 3,
+        "typeTag": "Section 3.0",
+        "title": "3.0 System Methodology & Operational Design"
+      },
+      {
+        "pointNumber": 4,
+        "typeTag": "Section 4.0",
+        "title": "4.0 Analytical Model & Governing Equations"
+      },
+      {
+        "pointNumber": 5,
+        "typeTag": "Section 5.0",
+        "title": "5.0 Experimental Setup & Data Collection"
+      },
+      {
+        "pointNumber": 6,
+        "typeTag": "Section 6.0",
+        "title": "6.0 Results & Quantitative Analysis"
+      },
+      {
+        "pointNumber": 7,
+        "typeTag": "Section 7.0",
+        "title": "7.0 Discussion & Comparative Performance"
+      },
+      {
+        "pointNumber": 8,
+        "typeTag": "Section 8.0",
+        "title": "8.0 Practical Usability & Operational Constraints"
+      },
+      {
+        "pointNumber": 9,
+        "typeTag": "Section 9.0",
+        "title": "9.0 Economic Assessment & Environmental Impact"
+      },
+      {
+        "pointNumber": 10,
+        "typeTag": "Section 10.0",
+        "title": "10.0 Conclusion & Academic References"
+      }
+    ]
+  },
+  {
+    "id": "gen_1788116313960_a77uf5",
+    "createdAt": "2026-08-30T18:58:33.961Z",
+    "topic": "Solar Energy",
+    "subject": "Physics",
+    "docType": "Presentation",
+    "pointCount": 5,
+    "tone": "Academic",
+    "language": "English",
+    "items": [
+      {
+        "pointNumber": 1,
+        "title": "Introduction to Solar Energy",
+        "category": "Intro"
+      },
+      {
+        "pointNumber": 2,
+        "title": "Basic Definitions and How Solar Energy Works",
+        "category": "Point 2"
+      },
+      {
+        "pointNumber": 3,
+        "title": "Main Components and Hardware Structure",
+        "category": "Point 3"
+      },
+      {
+        "pointNumber": 4,
+        "title": "Key Theoretical Principles in Physics",
+        "category": "Point 4"
+      },
+      {
+        "pointNumber": 5,
+        "title": "Conclusion & Final Takeaways",
+        "category": "Summary"
+      }
+    ]
+  },
+  {
+    "id": "gen_1788114715264_bam7u6",
+    "createdAt": "2026-08-30T18:31:55.264Z",
+    "topic": "Projectile Motion",
+    "subject": "Physics",
+    "docType": "Report",
+    "pointCount": 10,
+    "tone": "Professional",
+    "language": "English",
+    "items": [
+      {
+        "sectionNumber": "1.0",
+        "title": "1.0 Executive Summary & Background Study of Projectile Motion",
+        "category": "Introduction & Background",
+        "paragraphs": [
+          "This comprehensive report investigates Projectile Motion within the context of Physics. The objective is to provide a rigorous academic analysis of underlying concepts, methodology, analytical frameworks, and field applications.",
+          "Over recent years, rapid developments in Physics have highlighted the critical necessity of understanding Projectile Motion. This document establishes foundational principles, reviews current state-of-the-art literature, and outlines key technical insights."
+        ],
+        "bulletPoints": [
+          "Primary Purpose: Academic and practical synthesis of Projectile Motion.",
+          "Scope of Study: Theoretical models, operational design, empirical data, and future trends.",
+          "Methodology: Systematic literature review and quantitative benchmarking."
+        ],
+        "formulaOrKeyNote": "Fundamental Definition: Projectile Motion is defined as a systematic domain in Physics optimizing structural and operational metrics.",
+        "references": [
+          "Journal of Physics Research, Vol. 48, pp. 112-128, 2025.",
+          "International Review of Scientific Innovations, Academic Press, 2024."
+        ]
+      },
+      {
+        "sectionNumber": "2.0",
+        "title": "2.0 Literature Review & Contemporary Theoretical Framework of Projectile Motion",
+        "category": "Literature Review",
+        "paragraphs": [
+          "Extensive scholarly literature demonstrates that Projectile Motion operates under established physical and computational laws. Prior studies by leading researchers emphasized parameter optimization and structural efficiency.",
+          "Analyzing recent academic publications reveals consistent performance metrics. Comparative evaluations confirm that modern approaches offer significant advantages over traditional paradigms."
+        ],
+        "bulletPoints": [
+          "Historical evolution of theoretical models governing Projectile Motion.",
+          "Critical synthesis of major academic papers published in Physics.",
+          "Identification of key research gaps addressed in current literature."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (2.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "3.0",
+        "title": "3.0 System Architecture, Methodology & Operational Design of Projectile Motion",
+        "category": "Methodology & Design",
+        "paragraphs": [
+          "The architectural framework of Projectile Motion incorporates modular sub-systems designed for high throughput and reliability. Input variables undergo multi-stage processing to achieve target performance thresholds.",
+          "Rigorous engineering standards govern component selection and signal flow. Inter-module communication protocols ensure seamless data transfer across all operational layers."
+        ],
+        "bulletPoints": [
+          "Modular decomposition of primary system sub-components.",
+          "Sequential processing pipeline from raw input to final output.",
+          "Safety mechanisms and fault-tolerant architectural design."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (3.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "4.0",
+        "title": "4.0 Analytical Models, Governing Formulas & Mathematical Derivations of Projectile Motion",
+        "category": "Analytical Framework",
+        "paragraphs": [
+          "Mathematical modeling of Projectile Motion relies on system boundary equations and parameter estimation. Governing differential equations describe dynamic responses under varying load conditions.",
+          "Numerical calculations illustrate response curves and stability margins. Tuning system coefficients yields optimal transient response and steady-state precision."
+        ],
+        "bulletPoints": [
+          "Primary governing equations defining physical/computational dynamics.",
+          "Boundary conditions, constraints, and operational assumptions.",
+          "Sensitivity analysis evaluating output variance relative to parameter shifts."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (4.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "5.0",
+        "title": "5.0 Experimental Methodology, Testing Rig & Data Collection of Projectile Motion",
+        "category": "Experimental Setup",
+        "paragraphs": [
+          "Empirical evaluation of Projectile Motion was conducted using standardized testing equipment calibrated to international standards. Sensors monitored critical parameters at microsecond sampling intervals.",
+          "Data collection protocols ensured high fidelity and statistical rigor. Multiple experimental runs were performed to mitigate experimental noise and isolate systemic variables."
+        ],
+        "bulletPoints": [
+          "Hardware configuration and instrumentation calibration standards.",
+          "Sampling methodology and noise suppression filtering.",
+          "Validation protocols for statistical significance."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (5.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "6.0",
+        "title": "6.0 Results, Comparative Analysis & Performance Benchmarks of Projectile Motion",
+        "category": "Results & Analysis",
+        "paragraphs": [
+          "Quantitative results confirm that implementation of Projectile Motion yields substantial performance gains. Measured throughput exceeded baseline expectations by a statistically significant margin.",
+          "Comparative benchmarks against conventional models demonstrate reduced error rates and enhanced resource efficiency across all test scenarios."
+        ],
+        "bulletPoints": [
+          "Key empirical data points and throughput benchmarks achieved.",
+          "Comparative performance curves against industry standard baselines.",
+          "Error distribution and statistical deviation analysis."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (6.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "7.0",
+        "title": "7.0 Detailed Discussion, Practical Implications & Field Usability of Projectile Motion",
+        "category": "Discussion & Utility",
+        "paragraphs": [
+          "Interpreting experimental outcomes underscores the practical utility of Projectile Motion in real-world deployment environments. Translating theoretical models into active field systems provides immediate operational benefits.",
+          "Practitioners in Physics must consider environmental factors, operator training, and integration overhead when adopting these principles."
+        ],
+        "bulletPoints": [
+          "Strategic implications for industry practitioners and academic researchers.",
+          "Integration guidelines for incorporating Projectile Motion into legacy workflows.",
+          "Risk management factors during full-scale deployment."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (7.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "8.0",
+        "title": "8.0 Operational Constraints, Limitations & Risk Analysis of Projectile Motion",
+        "category": "Risk & Constraints",
+        "paragraphs": [
+          "While Projectile Motion delivers strong performance, explicit operational limitations exist. High initial capital requirements and specialized maintenance protocols represent key barriers to immediate adoption.",
+          "Mitigating operational risks requires structured maintenance schedules, redundancy systems, and continuous monitoring protocols."
+        ],
+        "bulletPoints": [
+          "Physical, systemic, and financial boundaries limiting system performance.",
+          "Potential single-point failure modes and mitigation strategies.",
+          "Maintenance overhead and long-term operating costs."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (8.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "9.0",
+        "title": "9.0 Economic Evaluation, ROI & Environmental Sustainability of Projectile Motion",
+        "category": "Economic & Eco Impact",
+        "paragraphs": [
+          "A thorough financial assessment indicates a positive Return on Investment (ROI) within an estimated 18-24 month window. Operational efficiency savings amortize initial implementation expenditures rapidly.",
+          "From an environmental perspective, optimized energy consumption lowers carbon emissions, aligning with global sustainability standards."
+        ],
+        "bulletPoints": [
+          "Total Cost of Ownership (TCO) break-down across lifetime lifecycle.",
+          "Energy efficiency metrics and environmental impact mitigation.",
+          "Regulatory compliance and green standard alignment."
+        ],
+        "formulaOrKeyNote": "Key Formula / Analytical Note (9.0): System parameter evaluation for Projectile Motion indicates high correlation between structured methodology and outcome quality.",
+        "references": [
+          "IEEE Transactions on Physics, Vol. 14, Issue 3, 2025.",
+          "Standardized Guidelines for Projectile Motion, Global Technical Institute."
+        ]
+      },
+      {
+        "sectionNumber": "10.0",
+        "title": "10.0 Conclusion, Recommendations & Academic References",
+        "category": "Conclusion & References",
+        "paragraphs": [
+          "In conclusion, Projectile Motion stands as a pivotal cornerstone within Physics. The quantitative data, theoretical evaluations, and empirical findings presented in this report validate its profound impact and utility.",
+          "To maximize performance, stakeholders should adopt recommended standards, maintain continuous quality checks, and invest in continuous research."
+        ],
+        "bulletPoints": [
+          "Core Finding: Implementation of Projectile Motion significantly enhances operational efficiency.",
+          "Recommendation 1: Establish standardized continuous monitoring protocols.",
+          "Recommendation 2: Foster interdisciplinary collaboration between Physics research labs."
+        ],
+        "formulaOrKeyNote": "Final Verdict: Projectile Motion represents a benchmark paradigm for state-of-the-art advancement in Physics.",
+        "references": [
+          "Salar Content Generator Academic Library, Publication Ref: SCG-15263.",
+          "Global Academic Database for Physics & Applied Sciences, 2026 Edition."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gen_1788114419476_io8k4k",
+    "createdAt": "2026-08-30T18:26:59.485Z",
+    "topic": "Artificial Intelligence in Healthcare",
+    "subject": "Computer Science",
+    "docType": "Presentation",
+    "pointCount": 5,
+    "tone": "Academic",
+    "language": "English",
+    "items": [
+      {
+        "slideNumber": 1,
+        "title": "Introduction & Overview of Artificial Intelligence in Healthcare",
+        "subtitle": "Field: Computer Science • Tone: Academic",
+        "bulletPoints": [
+          "Definition and fundamental principles governing Artificial Intelligence in Healthcare.",
+          "Historical development, milestone breakthroughs, and relevance to Computer Science.",
+          "Core scope, key objectives, and structure of this presentation deck."
+        ],
+        "detailedText": "This presentation delivers an in-depth analysis of Artificial Intelligence in Healthcare within the domain of Computer Science. We examine foundational concepts, operational frameworks, real-world utility, and future outlook.",
+        "speakerNotes": "Welcome everyone. Today we explore Artificial Intelligence in Healthcare. Pay close attention to how theoretical models translate directly into actionable domain applications in Computer Science.",
+        "keyTakeaway": "Understanding Artificial Intelligence in Healthcare provides critical foundation for modern Computer Science advancements."
+      },
+      {
+        "slideNumber": 2,
+        "title": "Core Theoretical Framework & Fundamentals of Artificial Intelligence in Healthcare",
+        "subtitle": "Key Analysis Point 1",
+        "bulletPoints": [
+          "Primary mathematical equations and governing principles behind Artificial Intelligence in Healthcare.",
+          "Key models, parameters, and theoretical assumptions established by researchers.",
+          "Interplay between foundational laws and practical system outputs."
+        ],
+        "detailedText": "The theoretical foundation of Artificial Intelligence in Healthcare relies on standardized scientific paradigms. These principles define performance limits, systemic constraints, and operational efficiency.",
+        "speakerNotes": "Elaborate on Core Theoretical Framework & Fundamentals. Emphasize how this impacts real-world applications in Computer Science.",
+        "keyTakeaway": "Key Point 1: Strategic mastery of core theoretical framework & fundamentals is essential for optimal outcomes."
+      },
+      {
+        "slideNumber": 3,
+        "title": "System Architecture & Working Mechanism of Artificial Intelligence in Healthcare",
+        "subtitle": "Key Analysis Point 2",
+        "bulletPoints": [
+          "Step-by-step operational workflow from initial input to final execution.",
+          "Critical hardware/software components, modules, and sub-systems involved.",
+          "Data flow, energy conversion, or signal processing pathways within Artificial Intelligence in Healthcare."
+        ],
+        "detailedText": "Analyzing the working mechanism reveals how components synchronize. Optimization at each phase minimizes efficiency loss and operational overhead.",
+        "speakerNotes": "Elaborate on System Architecture & Working Mechanism. Emphasize how this impacts real-world applications in Computer Science.",
+        "keyTakeaway": "Key Point 2: Strategic mastery of system architecture & working mechanism is essential for optimal outcomes."
+      },
+      {
+        "slideNumber": 4,
+        "title": "Major Categories, Types & Classifications of Artificial Intelligence in Healthcare",
+        "subtitle": "Key Analysis Point 3",
+        "bulletPoints": [
+          "Taxonomy of primary architectures and sub-types within Artificial Intelligence in Healthcare.",
+          "Comparative matrix of features, throughput, scale, and deployment environments.",
+          "Selection criteria based on cost, complexity, and performance demands."
+        ],
+        "detailedText": "Categorizing variants allows tailored deployment. Depending on project constraints, engineers choose specific operational modes best suited for performance.",
+        "speakerNotes": "Elaborate on Major Categories, Types & Classifications. Emphasize how this impacts real-world applications in Computer Science.",
+        "keyTakeaway": "Key Point 3: Strategic mastery of major categories, types & classifications is essential for optimal outcomes."
+      },
+      {
+        "slideNumber": 5,
+        "title": "Conclusion, Recommendations & Q&A",
+        "subtitle": "Final Presentation Summary",
+        "bulletPoints": [
+          "Core findings emphasize the transformative potential of Artificial Intelligence in Healthcare in Computer Science.",
+          "Success requires strategic planning, adherence to best practices, and continuous evaluation.",
+          "Thank you for your attention. Open floor for questions and discussion."
+        ],
+        "detailedText": "Concluding this presentation, Artificial Intelligence in Healthcare stands as a pivotal field of study. Integrating these insights into academic and practical workflows drives measurable success.",
+        "speakerNotes": "Conclude with enthusiasm. Invite questions from the audience regarding implementation, research gaps, or future directions.",
+        "keyTakeaway": "Future progress in Computer Science relies heavily on continuous innovation in Artificial Intelligence in Healthcare."
+      }
+    ]
+  }
+]

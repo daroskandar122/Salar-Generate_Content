@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salar-Content-Genreator | Academic Presentation & Report Outline Generator</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Noto Sans Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="text-slate-100 min-h-screen flex flex-col justify-between p-4 md:p-8">
+
+    <!-- Top Navigation Header -->
+    <header class="max-w-4xl mx-auto w-full flex justify-between items-center mb-8 pb-4 border-b border-slate-800/80">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-indigo-600 to-purple-600 flex items-center justify-center font-black text-xl text-white shadow-lg shadow-indigo-500/20">
+                S
+            </div>
+            <div>
+                <h1 class="text-xl md:text-2xl font-black gradient-text tracking-tight">
+                    Salar-Content-Genreator
+                </h1>
+                <p class="text-xs text-slate-400 font-medium">دروستکەری ئاوتڵاین بۆ سمینار و راپۆرت • Outline & Content Generator</p>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button onclick="toggleHistoryDrawer(true)" class="header-badge px-4 py-2 rounded-xl text-xs font-semibold text-indigo-300 hover:text-white transition-all flex items-center gap-2 hover:border-indigo-500">
+                <span>📂 History</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto w-full flex-grow">
+
+        <!-- Form Box -->
+        <div class="glass-box rounded-3xl p-6 md:p-8 shadow-2xl mb-8 border border-slate-800">
+            <form id="outlineForm" class="space-y-5">
+                
+                <!-- Topic Input -->
+                <div>
+                    <label for="topic" class="block text-sm font-bold text-slate-200 mb-2">
+                        ناوی بابەتەکەت بنوسە بە ئینگلیزی <span class="text-rose-400">*</span>
+                    </label>
+                    <input type="text" id="topic" required placeholder="e.g., Solar Energy, Quantum Physics, Artificial Intelligence..."
+                        class="w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 text-sm focus:outline-none focus:border-indigo-500 text-white placeholder-slate-500 shadow-inner">
+                </div>
+
+                <!-- Subject Input -->
+                <div>
+                    <label for="subject" class="block text-sm font-bold text-slate-200 mb-2">ناوی بەشەکەت</label>
+                    <input type="text" id="subject" placeholder="e.g., Physics, Computer Science, Engineering"
+                        class="w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 text-sm focus:outline-none focus:border-indigo-500 text-white placeholder-slate-500">
+                </div>
+
+                <!-- Assignment Type & Point Count -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div>
+                        <label for="docType" class="block text-sm font-bold text-slate-200 mb-2">هەڵی بژێرە بۆ سمینارت دەوێ یان ڕاپۆرت</label>
+                        <select id="docType" class="w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 text-sm focus:outline-none focus:border-indigo-500 text-white">
+                            <option value="Presentation">سمینار پرێزنتەیشن</option>
+                            <option value="Report">راپۆرت</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="pointCount" class="block text-sm font-bold text-slate-200 mb-2">
+                            ژمارەی خاڵەکان بۆ سمینار یان راپۆرت
+                        </label>
+                        <select id="pointCount" class="w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 text-sm focus:outline-none focus:border-indigo-500 text-white">
+                            <option value="5">5 Points - Quick</option>
+                            <option value="8" selected>8 Points - Standard</option>
+                            <option value="10">10 Points - Detailed</option>
+                            <option value="12">12 Points - Advanced</option>
+                            <option value="15">15 Points - Extended</option>
+                            <option value="20">20 Points - Full Outline</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" id="submitBtn" class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold py-4 rounded-2xl transition-all shadow-lg text-base tracking-wide transform active:scale-[0.99] flex items-center justify-center gap-2">
+                    <span id="btnSpinner" class="hidden loading-pulse">⏳</span>
+                    <span id="btnText">🚀 Generate Custom Outline</span>
+                </button>
+            </form>
+        </div>
+
+        <!-- Result Box (Hidden by default) -->
+        <div id="resultBox" class="hidden glass-box rounded-3xl p-6 md:p-8 shadow-2xl border border-indigo-500/30">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6 pb-4 border-b border-slate-800">
+                <div>
+                    <h2 id="projectTitleDisplay" class="font-bold text-indigo-400 text-lg">Generated Outline Cards</h2>
+                    <p id="projectMetaDisplay" class="text-xs text-slate-400">Tailored structure based on your assignment type.</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button onclick="exportPptx()" class="text-xs bg-indigo-600 hover:bg-indigo-500 text-white px-3.5 py-2 rounded-xl font-semibold transition-colors flex items-center gap-1 shadow-md">
+                        📊 Export PPTX
+                    </button>
+                    <button onclick="exportDocx()" class="text-xs bg-purple-600 hover:bg-purple-500 text-white px-3.5 py-2 rounded-xl font-semibold transition-colors flex items-center gap-1 shadow-md">
+                        📄 Export DOCX
+                    </button>
+                    <button onclick="copyAllText()" class="text-xs bg-indigo-600/80 hover:bg-indigo-500 text-white px-4 py-2 rounded-xl font-semibold transition-colors flex items-center gap-1.5 shadow-md">
+                        📋 Copy All Points
+                    </button>
+                </div>
+            </div>
+
+            <!-- Display Outline Cards Container -->
+            <div id="outputContainer" class="space-y-4">
+                <!-- Dynamically generated point cards go here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- History Drawer Modal -->
+    <div id="historyDrawer" class="hidden fixed inset-0 z-50 flex justify-end">
+        <div onclick="toggleHistoryDrawer(false)" class="drawer-overlay fixed inset-0"></div>
+        <div class="relative w-full max-w-md bg-slate-950 border-l border-slate-800 p-6 flex flex-col justify-between h-full z-10 shadow-2xl">
+            <div>
+                <div class="flex justify-between items-center mb-6 pb-4 border-b border-slate-800">
+                    <h3 class="font-extrabold text-white text-lg flex items-center gap-2">
+                        📂 Generation History
+                    </h3>
+                    <button onclick="toggleHistoryDrawer(false)" class="text-slate-400 hover:text-white p-2 text-sm font-bold">
+                        ✕
+                    </button>
+                </div>
+                <div id="historyContainer" class="space-y-3 overflow-y-auto max-h-[calc(100vh-140px)] pr-1">
+                    <!-- History items injected here -->
+                </div>
+            </div>
+            <div class="pt-4 border-t border-slate-800 text-center text-xs text-slate-500">
+                Salar-Content-Genreator Engine
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast" class="hidden"></div>
+
+    <footer class="text-center text-xs text-slate-500 mt-10">
+        Academia Outline Engine • Designed for University Students
+    </footer>
+
+    <!-- App Script -->
+    <script src="/app.js"></script>
+</body>
+</html>
